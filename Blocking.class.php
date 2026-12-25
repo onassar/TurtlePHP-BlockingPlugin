@@ -121,7 +121,7 @@
             $configData = static::_getConfigData();
             $userAgents = $configData['userAgents'];
             foreach ($userAgents as $userAgent) {
-                if (strstr($httpUserAgent, $userAgent) !== false) {
+                if (stristr($httpUserAgent, $userAgent) !== false) {
                     $method = 'userAgents';
                     static::_handleBlock($method, $httpUserAgent, $userAgent);
                 }
